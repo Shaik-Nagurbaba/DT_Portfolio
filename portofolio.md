@@ -1,23 +1,16 @@
-#My Portfolio
+# Student Portfolio
 
-##About Me
+## About
+I am learning Python, web development, Git, and technical documentation.
 
- Interest:
- -Anime
- -Manga
- -Manwha
- -Songs
+## Projects
+- **Python Calculator:** A command-line calculator.
+- **Responsive Web Page:** An HTML and CSS practice project.
 
-##Skills
+## How to Run
+```bash
+python calculator.py
+```
 
--Nothing Much
-
-##Project
-
--Pyhton
--WD
--DT
-
-##Contact
-
-Phone: 1234567890
+## Contact
+Add only the contact details you are comfortable sharing publicly.
